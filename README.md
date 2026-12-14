@@ -45,7 +45,8 @@ The website consists of five main pages:
 - NURUL FARISHA ELMIERA BINTI MOHD FAISAL (2024229008)
 
 7. Project Purpose
+   
 This website was developed as part of the IMD318 group assignment to apply web design and development skills in creating a corporate website.
 
- 8. Website Link
+ 9. Website Link
     https://2024275504-jpg.github.io/DailyDose/ 
