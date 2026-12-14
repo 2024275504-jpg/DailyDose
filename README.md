@@ -1,9 +1,10 @@
 Daily Dose – Corporate Website
 
  1. Project Description
+    
 Daily Dose is a Malaysian bakery and café corporate website developed to introduce the company, showcase its products, share brand collaborations and provide contact information to customers.
 
- 2. Project Objectives
+ 3. Project Objectives
 - To introduce Daily Dose and its products.
 - To provide information about the company and its background.
 - To showcase the products and brand collaborations.
