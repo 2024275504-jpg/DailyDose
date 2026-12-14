@@ -1,4 +1,4 @@
-#Daily Dose – Corporate Website
+Daily Dose – Corporate Website
 
  1. Project Description
 Daily Dose is a Malaysian bakery and café corporate website developed to introduce the company, showcase its products, share brand collaborations and provide contact information to customers.
@@ -12,12 +12,11 @@ Daily Dose is a Malaysian bakery and café corporate website developed to introd
 
 3. Website Pages
 The website consists of five main pages:
-
-1. Home
-2. About Us
-3. Products
-4. News & Activities
-5. Contact Us
+-  Home
+-  About Us
+-  Products
+-  News & Activities
+-  Contact Us
 
  4. Technologies Used
 - HTML5
@@ -39,13 +38,14 @@ The website consists of five main pages:
 
  6. Project Team
 **Group Members:**
-- RAUDHATUL JANNAH BINTI ABDUL GHANI
-- NURUL FATIHAH BINTI AHMAD HADZLY
-- NUR DANISHYA JASMIN BINTI ZULSHUKRI
-- HURIN AQILAH BINTI FUDZLY 
-- NURUL FARISHA ELMIERA BINTI MOHD FAISAL
+- RAUDHATUL JANNAH BINTI ABDUL GHANI (2024275504)
+- NURUL FATIHAH BINTI AHMAD HADZLY (2024680602)
+- NUR DANISHYA JASMIN BINTI ZULSHUKRI (2024435326)
+- HURIN AQILAH BINTI FUDZLY (2024408674)
+- NURUL FARISHA ELMIERA BINTI MOHD FAISAL (2024229008)
 
 7. Project Purpose
 This website was developed as part of the IMD318 group assignment to apply web design and development skills in creating a corporate website.
 
  8. Website Link
+    https://2024275504-jpg.github.io/DailyDose/ 
