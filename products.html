@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore cakes, desserts, meals and drinks from Gula Cakery.">
+    <title>Our Menu | DAILY DOSE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <span class="logo-name">DAILY DOSE</span>
+        <span class="logo-subtitle">BAKERY & CAFÉ</span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="news.html">News & Activities</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="products.html" class="header-button">Explore Menu</a>
+</header>
+
+<main>
+
+    <section class="products-hero">
+        <div>
+            <p>MADE WITH LOVE, SERVED WITH JOY</p>
+            <h1>Our Menu</h1>
+            <span>Something delightful for every craving.</span>
+        </div>
+    </section>
+
+    <section class="menu-intro">
+        <p class="about-label">A TASTE OF DAILY DOSE</p>
+        <h2>Discover Your Favourite</h2>
+        <p>
+            From signature cakes and handcrafted desserts to comforting
+            meals and refreshing drinks, explore our selection of treats
+            made to bring people together.
+        </p>
+    </section>
+
+    <section class="menu-section">
+
+        <div class="menu-heading">
+            <p class="about-label">EXPLORE OUR SELECTION</p>
+            <h2>Food & Beverages</h2>
+        </div>
+
+        <div class="menu-filter" id="menuFilter" aria-label="Filter menu categories">
+            <button class="menu-filter-btn active" data-category="all">All Menu</button>
+            <button class="menu-filter-btn" data-category="bundles">Bundles</button>
+            <button class="menu-filter-btn" data-category="bestsellers">Bestsellers</button>
+            <button class="menu-filter-btn" data-category="cakes">Sliced Cakes</button>
+            <button class="menu-filter-btn" data-category="lunch">Lunch Set</button>
+            <button class="menu-filter-btn" data-category="breakfast">Breakfast</button>
+            <button class="menu-filter-btn" data-category="appetizers">Appetizers</button>
+            <button class="menu-filter-btn" data-category="mains">Mains</button>
+            <button class="menu-filter-btn" data-category="burgers">Burgers</button>
+            <button class="menu-filter-btn" data-category="pasta">Pasta</button>
+            <button class="menu-filter-btn" data-category="asians">Asians</button>
+            <button class="menu-filter-btn" data-category="nibbles">Nibbles</button>
+            <button class="menu-filter-btn" data-category="others">Others</button>
+            <button class="menu-filter-btn" data-category="cookies">Cookies</button>
+            <button class="menu-filter-btn" data-category="coffee">Coffee</button>
+            <button class="menu-filter-btn" data-category="drinks">Other Drinks</button>
+        </div>
+
+        <div id="menuProducts" class="menu-products"></div>
+
+        <p class="menu-note">
+            * Prices are displayed in Malaysian Ringgit (RM).
+            Menu items and prices may be subject to change.
+        </p>
+
+    </section>
+
+    <section class="menu-closing">
+        <p>A LITTLE SOMETHING FOR EVERYONE</p>
+        <h2>Make Every Moment<br>A Little Sweeter.</h2>
+        <a href="contact.html" class="about-button">Get In Touch</a>
+    </section>
+
+</main>
+
+
+
+<footer class="site-footer">
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <span class="logo-main">DAILY DOSE</span>
+            <p>A Little Sweetness, A Lot of Love.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="news.html">News & Activities</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>GET IN TOUCH</h3>
+            <p>19, Jalan PJS 11/20,<br>
+            Bandar Sunway, 47500,<br>
+            Petaling Jaya, Selangor.</p>
+            <p>+60111-6353232</p>
+            <p>hello@dailydose.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Daily Dose. All Rights Reserved.</p>
+        <p>MADE WITH LOVE IN MALAYSIA</p>
+    </div>
+</footer>
+
+
+
+<script>
+const menuData = [
+    {
+        id: "bundles",
+        title: "Dose's Signature Bundles",
+        items: [
+            ["Dose's Mix & Match (4 Slices)", "RM68.00"],
+            ["Dose's Tea Time (2 Slices + 2 Drinks)", "RM52.00"],
+            ["Dose's Family Feast for 4", "RM158.00"],
+            ["Dose's Family Feast for 6", "RM258.00"]
+        ]
+    },
+    {
+        id: "bestsellers",
+        title: "Bestsellers",
+        items: [
+            ["Matilda Cake (S)", "RM29.00"],
+            ["Heavenly Tiramisu Cake in Jar", "RM24.00"],
+            ["Grilled Chicken Chop", "RM29.00"],
+            ["Crispy Chicken Spicy Buttermilk Pasta", "RM29.00"],
+            ["Spaghetti Carbonara", " RM26.00"],
+            ["Chef's Signature Tiramisu (S)", "RM28.00"],
+            ["Berry Pavlova (S)", "RM19.00"]
+        ]
+    },
+    {
+        id: "cakes",
+        title: "Sliced Cakes : Signatures",
+        items: [
+            ["London Caramel Chocolate Cake (S)", "RM19.00"],
+            ["Matilda Cake (S)", "RM29.00"],
+            ["Raspberry Pistachio Cake (S)", "RM18.00"],
+            ["Berry Pavlova (S)", "RM19.00"],
+            ["Speculoos Cheesecake (S)", "RM19.00"],
+            ["Double Chocolate Hazelnut (S)", "RM18.00"],
+            ["Original Burnt Cheesecake (S)", "RM17.00"],
+            ["Pandan Gula Melaka (S)", "RM17.00"],
+            ["Carrot Cake (S)", "RM19.00"],
+            ["Macadamia Baked Cheesecake (S)", "RM19.00"]
+        ]
+    },
+    {
+        id: "lunch",
+        title: "Lunch Set",
+        items: [
+            ["Spaghetti Aglio Olio Crispy Chicken (Lunch Set)", "RM25.00"],
+            ["Grilled Chicken Chop with Rice (Lunch Set)", "RM25.00"],
+            ["Mee Goreng (Lunch Set)", "RM25.00"],
+            ["Classic Breaded Chicken Chop (Lunch Set)", "RM25.00"]
+        ]
+    },
+    {
+        id: "breakfast",
+        title: "Breakfast Menu",
+        items: [
+            ["Big Breakfast", " RM27.00"],
+            ["Tuna Melt Croissant", "RM26.00"],
+            ["Butter Croissant", "RM9.00"],
+            ["French Toast Maple with Syrup & Berries", "RM21.00"]
+        ]
+    },
+    {
+        id: "appetizers",
+        title: "Appetizers",
+        items: [
+            ["Caesar Salad (v)", "RM20.00"],
+            ["Mushroom Soup (v)", "RM19.00"],
+            ["Prawn Gambas", "RM25.00"],
+            ["Cekodok Pisang", "RM18.00"],
+            ["Chicken Mushroom Pot Pie", "RM19.00"],
+            ["Sweet Potato Fries", "RM15.00"]
+        ]
+    },
+    {
+        id: "mains",
+        title: "Mains",
+        items: [
+            ["Grilled Chicken Chop", "RM29.00"],
+            ["Chilli Butter Cream with Mantao Bread", " RM30.00"],
+            ["Fish and Chips", "RM25.00"],
+            ["Grilled Lamb", "RM59.00"],
+            ["Classic Breaded Chicken Chop", "RM28.00"],
+            ["Crispy Fried Chicken Chop", "RM29.00"],
+            ["Pan Seared Salmon", "RM47.00"]
+        ]
+    },
+    {
+        id: "burgers",
+        title: "Burgers",
+        items: [
+            ["Classic GC Beef Burger", "RM29.00"],
+            ["BBQ Beef Bacon Burger", "RM36.00"]
+        ]
+    },
+    {
+        id: "pasta",
+        title: "Pasta",
+        items: [
+            ["Spaghetti Aglio Olio", " RM23.00"],
+            ["Spaghetti Carbonara", " RM29.00"],
+            ["Spaghetti Bolognese", "RM29.00"],
+            ["Crispy Chicken Spicy Buttermilk Pasta", "RM28.00"],
+            ["Spaghetti Masak Lemak Cili Padi", " RM28.00"],
+            ["Spaghetti Meatballs", "RM33.00"],
+            ["Creamy Chicken Pesto", "RM29.00"],
+            ["Cheesy Mac and Cheese", "RM29.00"],
+            ["Creamy Tiger Prawn Pasta", "RM30.00"]
+        ]
+    },
+    {
+        id: "asians",
+        title: "Asians",
+        items: [
+            ["Nasi Daging Dendeng", "RM30.00"],
+            ["Kuey Teow Goreng", "RM25.00"],
+            ["Mee Goreng", "RM25.00"],
+            ["Local Platter", "RM36.00"],
+            ["Nasi Kerabu", "RM30.00"],
+            ["Kampung Fried Rice", "RM26.00"],
+            ["Dose's Signature Nasi Goreng", "RM26.00"],
+            ["Mum's Tomato Rice", "RM27.00"]
+        ]
+    },
+    {
+        id: "nibbles",
+        title: "Nibbles",
+        items: [
+            ["French Fries", "RM16.00"],
+            ["Sweet Potato Fries", "RM20.00"],
+            ["Chicken Tenders", "RM22.00"],
+            ["Cheesy Fries with Streaky Beef", "RM23.00"],
+            ["Mashed Potatoes", "RM9.00"],
+            ["Garlic Bread (3 Pieces)", "RM12.00"],
+            ["Onion Rings", "RM16.00"],
+            ["Buffalo Wings", "RM26.00"]
+        ]
+    },
+    {
+        id: "others",
+        title: "Others",
+        items: [
+            ["Loaded Blueberry Tart", "RM22.00"],
+            ["Old Fashioned Strawberry Tart", "RM21.00"],
+            ["Keylime Tart (S)", "RM16.00"],
+            ["Chef's Signature Tiramisu (S)", "RM28.00"],
+            ["Heavenly Tiramisu Cake in Jar", "RM24.00"],
+            ["Choux Pastries (8pcs)", "RM18.00"],
+            ["Berries Pavlova Nest", "RM18.00"],
+            ["Chocolate Tiramisu in Jar", "RM20.00"],
+            ["Pistachio Tiramisu in Jar", "RM32.00"],
+            ["Dark Chocolate Tart", "RM18.00"],
+            ["Banoffee Pie Tart", "RM18.00"],
+            ["Chocolate Hazelnut Cheese Tart (S)", "RM17.00"],
+            ["Milky Chocolate Cromboloni", "RM18.00"],
+            ["Chocolate Hazelnut Cromboloni", "RM18.00"],
+            ["Pistachio Cromboloni", "RM18.00"]
+        ]
+    },
+    {
+        id: "cookies",
+        title: "Cookies",
+        items: [
+            ["Danish Butter Cookies", "RM32.00"],
+            ["Hazelnut Chocolate Pod Cookies", "RM35.00"],
+            ["Chocolate Chip Cookies", "RM35.00"],
+            ["Butter Cornflakes Cookies", "RM37.00"]
+        ]
+    },
+    {
+        id: "coffee",
+        title: "Coffee",
+        items: [
+            ["Espresso (H)", "RM8.00"],
+            ["Cafe Latte", " RM13.00"],
+            ["Americano", " RM11.00"],
+            ["Cappuccino", " RM14.00"],
+            ["Caramel Latte", " RM14.00"],
+            ["Chai Latte", " RM11.00"],
+            ["Espresso Macchiato (H)", "RM9.00"],
+            ["Hazelnut Latte", " RM15.00"],
+            ["Mocha Latte", " RM14.00"],
+            ["Toffeenut Latte", "RM15.00"],
+            ["Vanilla Latte", " RM14.00"]
+        ]
+    },
+    {
+        id: "drinks",
+        title: "Drinks: Others",
+        items: [
+            ["Teh Tarik", " RM9.00"],
+            ["Chocolate", " RM14.00"],
+            ["Matcha Green Tea Latte", " RM15.00"],
+            ["Iced Soda", " RM16.00"],
+            ["Fresh Cold-Pressed Fruit Juice", " RM17.00"],
+            ["Smoothie", " RM21.00"],
+            ["Milkshake", " RM25.00"],
+            ["Honey Lemon Passion", " RM10.00"],
+            ["Soft Drinks", " RM6.00"],
+            ["Bottled Water (500ml)", "RM4.50"]
+        ]
+    }
+];
+
+const menuContainer = document.getElementById("menuProducts");
+const filterButtons = document.querySelectorAll(".menu-filter-btn");
+
+function displayMenu(category = "all") {
+    menuContainer.innerHTML = "";
+
+    const selectedMenus = category === "all"
+        ? menuData
+        : menuData.filter(menu => menu.id === category);
+
+    selectedMenus.forEach(menu => {
+        const section = document.createElement("section");
+        section.className = "menu-category";
+
+        const heading = document.createElement("h3");
+        heading.textContent = menu.title;
+        section.appendChild(heading);
+
+        const grid = document.createElement("div");
+        grid.className = "menu-item-grid";
+
+        menu.items.forEach(item => {
+            const card = document.createElement("article");
+            card.className = "menu-item-card";
+
+            const name = document.createElement("h4");
+            name.textContent = item[0];
+
+            const price = document.createElement("span");
+            price.textContent = item[1];
+
+            card.appendChild(name);
+            card.appendChild(price);
+            grid.appendChild(card);
+        });
+
+        section.appendChild(grid);
+        menuContainer.appendChild(section);
+    });
+}
+
+filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+        displayMenu(button.dataset.category);
+    });
+});
+
+displayMenu();
+</script>
+
+</body>
+</html>

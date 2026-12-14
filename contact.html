@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Daily Dose for enquiries and information.">
+    <title>Contact Us | DAILY DOSE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <span class="logo-name">DAILY DOSE</span>
+        <span class="logo-subtitle">BAKERY & CAFÉ</span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="news.html">News & Activities</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <a href="products.html" class="header-button">Explore Menu</a>
+</header>
+
+<main>
+
+    <section class="contact-hero">
+        <p>WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h1>Get In Touch</h1>
+        <span>Questions, enquiries or simply want to say hello?</span>
+    </section>
+
+    <section class="contact-intro">
+        <p class="about-label">CONTACT  DAILY DOSE</p>
+        <h2>Let's Start<br>A Conversation.</h2>
+        <p>
+            Whether you have a question, would like to make an enquiry
+            or need more information, feel free to reach out to us.
+        </p>
+    </section>
+
+    <section class="contact-main">
+
+        <div class="contact-details">
+            <p class="about-label">OUR INFORMATION</p>
+            <h2>We Are Here<br>For You.</h2>
+
+            <div class="contact-detail-item">
+                <span>ADDRESS</span>
+                <p>
+                    Daily Dose Sdn. Bhd. (1173066U)<br>
+                    19, Jalan PJS 11/20, Bandar Sunway,<br>
+                    47500 Petaling Jaya, Selangor.
+                </p>
+            </div>
+
+            <div class="contact-detail-item">
+                <span>PHONE</span>
+                <p><a href="tel:+601116353232">+60111-6353232</a></p>
+            </div>
+
+            <div class="contact-detail-item">
+                <span>EMAIL</span>
+                <p><a href="mailto:hello@dailydose.com">hello@dailydose.com</a></p>
+            </div>
+
+            <div class="contact-detail-item">
+                <span>OPENING HOURS</span>
+                <p>Daily · 10:00 AM – 10:00 PM</p>
+            </div>
+
+            <div class="contact-social">
+                <span>FOLLOW OUR JOURNEY</span>
+                <p>Find us on social media for the latest updates and activities.</p>
+            </div>
+        </div>
+
+        <div class="contact-form-area">
+            <p class="about-label">SEND US A MESSAGE</p>
+            <h2>Make An Enquiry</h2>
+
+            <form id="enquiryForm" class="enquiry-form">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter your phone number">
+                </div>
+
+
+
+                <div class="form-group">
+                    <label for="enquiryType">Enquiry Type *</label>
+                    <select id="enquiryType" name="enquiryType" required>
+                        <option value="">Select an enquiry type</option>
+                        <option value="Product Enquiry">Product Enquiry</option>
+                        <option value="Cake Order">Cake Order</option>
+                        <option value="Collaboration">Collaboration</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" rows="5"
+                              placeholder="Write your message here..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">
+                    Submit Enquiry
+                </button>
+
+                <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+    </section>
+
+    <section class="contact-closing">
+        <p>MADE WITH PASSION, SHARED WITH LOVE</p>
+        <h2>We Look Forward<br>To Hearing From You.</h2>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <span class="logo-main">DAILY DOSE</span>
+            <p>A Little Sweetness, A Lot of Love.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="news.html">News & Activities</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>GET IN TOUCH</h3>
+            <p>19, Jalan PJS 11/20,<br>
+            Bandar Sunway, 47500,<br>
+            Petaling Jaya, Selangor.</p>
+            <p>+60111-6353232</p>
+            <p>hello@dailydose.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Daily Dose. All Rights Reserved.</p>
+        <p>MADE WITH LOVE IN MALAYSIA</p>
+    </div>
+</footer>
+
+
+<script>
+
+const enquiryForm = document.getElementById("enquiryForm");
+const formFeedback = document.getElementById("formFeedback");
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbxhg60qwG5xkCn-2sZHtOf4iRSa42uikrBNAE42Da7Ifq3CDiI5g0YhuJlsDmggvqww/exec";
+
+enquiryForm.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    if (!enquiryForm.checkValidity()) {
+        enquiryForm.reportValidity();
+        return;
+    }
+
+    const submitButton = enquiryForm.querySelector(
+        'button[type="submit"]'
+    );
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+    formFeedback.textContent = "Submitting your enquiry...";
+
+    try {
+        await fetch(scriptURL, {
+            method: "POST",
+            mode: "no-cors",
+            body: new URLSearchParams(
+                new FormData(enquiryForm)
+            )
+        });
+
+        formFeedback.textContent =
+            "Your enquiry has been submitted. Thank you for contacting Daily Dose!";
+
+        enquiryForm.reset();
+
+    } catch (error) {
+        formFeedback.textContent =
+            "Unable to submit your enquiry. Please try again.";
+
+    } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = "Submit Enquiry";
+    }
+});
+
+</script>
+
+</body>
+</html>
